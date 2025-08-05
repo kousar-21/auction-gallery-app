@@ -1,0 +1,75 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Leather Watch",
+      "description": "Classic men's leather watch with automatic movement.",
+      "currentBidPrice": 85.00,
+      "timeLeft": "2h 30m",
+      "bidsCount": 12,
+      "image": "https://i.ibb.co.com/n80S0YPP/patrick-amofah-EAUdh-Fj-R8-PQ-unsplash.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Gaming Laptop - 16GB RAM",
+      "description": "High-performance laptop perfect for gaming and streaming.",
+      "currentBidPrice": 720.00,
+      "timeLeft": "5h 15m",
+      "bidsCount": 27,
+      "image": "https://i.ibb.co.com/ymRx72Sz/surface-u-Rx-Ah-K7-Rg-Ww-unsplash.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Wireless Noise Cancelling Headphones",
+      "description": "Premium over-ear headphones with deep bass and long battery life.",
+      "currentBidPrice": 120.50,
+      "timeLeft": "1d 3h",
+      "bidsCount": 45,
+      "image": "https://i.ibb.co.com/HLwh1Z2D/simon-harmer-m0-MWINRf4-AI-unsplash.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Smartphone - 128GB",
+      "description": "Latest smartphone with OLED display and fast charging.",
+      "currentBidPrice": 500.00,
+      "timeLeft": "3h 45m",
+      "bidsCount": 30,
+      "image": "https://i.ibb.co.com/V0hnFf2R/vince-picipo-6x-It-p-RIQqg-unsplash.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Retro Vinyl Record Player",
+      "description": "Stylish turntable with Bluetooth and built-in speakers.",
+      "currentBidPrice": 65.00,
+      "timeLeft": "4h 20m",
+      "bidsCount": 19,
+      "image": "https://i.ibb.co.com/nMj5YVsL/41r-Qjb6w-Od-L-SL500.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Electric Mountain Bike",
+      "description": "Durable e-bike with fat tires and powerful motor.",
+      "currentBidPrice": 1100.00,
+      "timeLeft": "2d 6h",
+      "bidsCount": 52,
+      "image": "https://i.ibb.co.com/5Xw2R6BG/download.jpg"
+    },
+    {
+      "id": 7,
+      "title": "4K Action Camera",
+      "description": "Waterproof action cam with image stabilization and 60fps recording.",
+      "currentBidPrice": 150.5,
+      "timeLeft": "22h 10m",
+      "bidsCount": 33,
+      "image": "https://i.ibb.co.com/QvbnjnQW/download-1.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Designer Handbag",
+      "description": "Elegant designer handbag made of genuine leather.",
+      "currentBidPrice": 325.00,
+      "timeLeft": "6h 55m",
+      "bidsCount": 41,
+      "image": "https://i.ibb.co.com/xqDcbqz6/images.jpg"
+    }
+  ]
+  
